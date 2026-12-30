@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>農家民宿祖谷八景｜東祖谷の山あいの宿</title>
+<meta name="description" content="徳島県三好市東祖谷の農家民宿祖谷八景。そば打ち体験と田舎料理体験ができる、東祖谷中上の山あいの宿です。大歩危駅からタクシーで約40分。ご予約、体験の内容や料金のお問い合わせは、お電話（090-4789-6259）でどうぞ。">
+<meta name="theme-color" content="#202a22">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:site_name" content="農家民宿祖谷八景">
+<meta property="og:title" content="農家民宿祖谷八景｜東祖谷の山あいの宿">
+<meta property="og:description" content="そばを打ち、祖谷の夜に泊まる。そば打ちと田舎料理を体験できる、徳島県三好市東祖谷の農家民宿です。">
+<meta property="og:image" content="https://images.unsplash.com/photo-1614651857189-9e8cefefaf51?q=80&amp;w=1200&amp;h=630&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.5&amp;fp-y=0.4&amp;fp-z=1">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23202a22'/%3E%3Ctext x='32' y='45' font-size='38' font-family='serif' text-anchor='middle' fill='%23f0f2ea'%3E祖%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://images.unsplash.com">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Kaisei+Decol:wght@500&amp;family=Noto+Sans+JP:wght@400;500&amp;display=swap">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "農家民宿祖谷八景",
+  "address": {
+    "@type": "PostalAddress",
+    "addressRegion": "徳島県",
+    "addressLocality": "三好市",
+    "streetAddress": "東祖谷中上66-2"
+  },
+  "telephone": "090-4789-6259"
+}
+</script>
+<script>
+document.documentElement.classList.add('js');
+/* 写真が読み込めないとき、同じテーマの写真に差し替える */
+function swapPhoto(img, url) {
+  img.onerror = null;
+  if (img.parentNode.tagName === 'PICTURE') {
+    img.parentNode.querySelectorAll('source').forEach(function (s) { s.remove(); });
+  }
+  img.removeAttribute('srcset');
+  img.src = url;
+}
+</script>
+<style>
+:root {
+  /* 色: 杉の深緑（基調）／そばの花の白（淡色）／秋葉の山吹（電話ボタン専用） */
+  --cedar: #202a22;
+  --cedar-soft: #4c584d;
+  --cedar-line: rgba(32, 42, 34, .24);
+  --flower: #f0f2ea;
+  --flower-soft: #c6cdc0;
+  --flower-line: rgba(240, 242, 234, .26);
+  --call: #dda84a;
+  --call-hover: #e9bb68;
+
+  /* 書体 */
+  --font-heading: "Kaisei Decol", "Hiragino Mincho ProN", "Yu Mincho", serif;
+  --font-body: "Noto Sans JP", "Hiragino Sans", "Yu Gothic", sans-serif;
+
+  /* 文字の大きさ（スマホ） */
+  --fs-logo: clamp(56px, min(17vw, 10.5svh), 72px);
+  --fs-xl: 44px;
+  --fs-l: clamp(25px, 8vw, 32px);
+  --fs-m: 26px;
+  --fs-s: 20px;
+  --fs-body: 16px;
+  --fs-note: 12px;
+
+  /* 余白（8の倍数） */
+  --sp-1: 8px;
+  --sp-2: 16px;
+  --sp-3: 24px;
+  --sp-4: 40px;
+  --sp-5: 64px;
+  --sp-section: 96px;
+  --gutter: 20px;
+  --container: 1100px;
+
+  --radius: 2px;
+  --photo-tone: saturate(.86) contrast(1.05);
+  --bar: calc(56px + env(safe-area-inset-bottom, 0px));
+}
+@media (min-width: 768px) {
+  :root {
+    --fs-logo: clamp(72px, min(10vw, 15svh), 128px);
+    --fs-xl: 56px;
+    --fs-l: 40px;
+    --fs-m: 32px;
+    --fs-s: 24px;
+    --sp-section: 120px;
+    --gutter: 40px;
+  }
+}
+
+/* 土台 */
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+body {
+  margin: 0;
+  padding-bottom: var(--bar);
+  background: var(--cedar);
+  color: var(--cedar);
+  font: 400 var(--fs-body)/1.8 var(--font-body);
+  line-break: strict;
+  overflow-wrap: anywhere;
+  word-break: auto-phrase;
+  text-wrap: pretty;
+}
+h1, h2, h3, p, dl, dd, figure { margin: 0; }
+h2, h3, .catch {
+  font-family: var(--font-heading);
+  font-weight: 500;
+  line-height: 1.4;
+  letter-spacing: .08em;
+}
+h2 { font-size: var(--fs-l); }
+h3 { font-size: var(--fs-s); }
+img { display: block; width: 100%; height: auto; object-fit: cover; background: #56614f; filter: var(--photo-tone); }
+a { color: inherit; }
+:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
+.phrase { display: inline-block; }
+.container { width: 100%; max-width: calc(var(--container) + var(--gutter) * 2); margin-inline: auto; padding-inline: var(--gutter); }
+.section { padding-block: var(--sp-section); }
+.light { background: var(--flower); color: var(--cedar); }
+.dark { background: var(--cedar); color: var(--flower); }
+.sublabel { font-size: var(--fs-note); font-weight: 500; line-height: 1.4; letter-spacing: .16em; color: var(--cedar-soft); }
+.dark .sublabel { color: var(--flower-soft); }
+.prose p + p { margin-top: var(--sp-2); }
+
+/* 電話ボタン（山吹色はここだけに使う） */
+.call-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  min-height: 64px;
+  padding: 16px;
+  border-radius: var(--radius);
+  background: var(--call);
+  color: var(--cedar);
+  font-weight: 500;
+  line-height: 1.4;
+  letter-spacing: .04em;
+  text-decoration: none;
+  transition: background-color .2s;
+}
+.call-button:hover { background: var(--call-hover); }
+.call-button:focus-visible { outline-color: var(--flower); }
+.light .call-button:focus-visible { outline-color: var(--cedar); }
+.call-button svg { flex: none; width: 20px; height: 20px; fill: currentColor; }
+
+/* ヘッダー */
+.site-header { position: absolute; inset: 0 0 auto; z-index: 2; color: var(--flower); }
+.site-header .inner { display: flex; align-items: center; justify-content: space-between; min-height: 64px; padding-inline: max(var(--gutter), env(safe-area-inset-left)); }
+.site-name { font-family: var(--font-heading); letter-spacing: .12em; }
+.header-call { display: inline-flex; align-items: center; min-height: 44px; padding-inline: 8px; margin-right: -8px; text-underline-offset: 6px; text-decoration-thickness: 1px; }
+
+/* ファーストビュー */
+.hero { position: relative; display: flex; min-height: 100vh; min-height: 100svh; overflow: hidden; isolation: isolate; }
+.hero picture { position: absolute; inset: 0; z-index: -2; }
+.hero img { height: 100%; transform-origin: 50% 42%; animation: approach 20s ease-out both; }
+.hero::after {
+  content: ""; position: absolute; inset: 0; z-index: -1;
+  background:
+    linear-gradient(to bottom, rgba(20, 27, 21, .68), rgba(20, 27, 21, .12) 22%, rgba(20, 27, 21, 0) 36%, rgba(20, 27, 21, .8) 66%, rgba(20, 27, 21, .94)),
+    linear-gradient(to left, rgba(20, 27, 21, .62), rgba(20, 27, 21, .12) 42%);
+}
+@keyframes approach { to { transform: scale(1.08); } }
+.hero .inner { display: flex; flex-direction: column; justify-content: space-between; gap: var(--sp-3); width: 100%; padding: 80px var(--gutter) calc(var(--sp-3) + env(safe-area-inset-bottom, 0px)); }
+.hero-name { align-self: flex-end; display: flex; gap: var(--sp-1); writing-mode: vertical-rl; font-family: var(--font-heading); font-weight: 500; line-height: 1; }
+.hero-name { flex-direction: column; }
+.hero-name .kind { font-size: 16px; letter-spacing: .4em; }
+.hero-name .name { font-size: var(--fs-logo); letter-spacing: .1em; }
+.catch { font-size: var(--fs-m); }
+.hero .lead { margin-top: var(--sp-2); }
+.hero .call-button { width: 100%; margin-top: var(--sp-3); }
+
+/* 選ばれる理由 */
+.reasons h2 { margin-top: var(--sp-2); }
+.reason-list { margin-top: var(--sp-5); }
+.reason + .reason { margin-top: var(--sp-5); }
+.reason figure { margin-inline: calc(var(--gutter) * -1); }
+.reason .number { display: flex; align-items: center; gap: var(--sp-2); margin-top: var(--sp-3); font-family: var(--font-heading); font-size: var(--fs-s); line-height: 1.4; }
+.reason .number::after { content: ""; flex: 1; height: 1px; background: var(--cedar-line); }
+.reason h3 { margin-top: var(--sp-2); }
+.reason .prose { margin-top: var(--sp-2); }
+
+/* 宿の紹介 */
+.stay { display: grid; }
+.stay figure img { aspect-ratio: 4 / 5; }
+.stay .text { padding: var(--sp-5) var(--gutter) var(--sp-section); }
+.stay h2 { margin: var(--sp-2) 0 var(--sp-4); }
+figcaption { margin-top: var(--sp-1); font-size: var(--fs-note); line-height: 1.6; color: var(--flower-soft); }
+.stay figcaption { padding-inline: var(--gutter); }
+
+/* 宿泊案内 */
+.guide h2 { margin: var(--sp-2) 0 var(--sp-3); }
+.guide figure { margin: 0 calc(var(--gutter) * -1) var(--sp-5); }
+.facts { margin-top: var(--sp-4); border-top: 1px solid var(--line); }
+.light .facts { --line: var(--cedar-line); }
+.dark .facts { --line: var(--flower-line); }
+.facts > div { display: grid; grid-template-columns: 72px 1fr; gap: var(--sp-2); padding-block: var(--sp-2); border-bottom: 1px solid var(--line); }
+.facts dt { font-weight: 500; }
+.tel-link { display: inline-flex; align-items: center; min-height: 44px; margin-block: -8px; text-underline-offset: 4px; text-decoration-thickness: 1px; white-space: nowrap; }
+
+/* アクセス */
+.access h2 { margin-top: var(--sp-2); }
+.access .prose { margin-top: var(--sp-3); }
+.map { margin-top: var(--sp-5); }
+.map iframe { display: block; width: 100%; height: 400px; border: 0; border-radius: var(--radius); background: #56614f; filter: saturate(.6); }
+.map-link { display: inline-flex; align-items: center; min-height: 44px; margin-top: var(--sp-1); text-underline-offset: 6px; text-decoration-thickness: 1px; }
+
+/* よくある質問 */
+.faq h2 { margin-top: var(--sp-2); }
+.faq-list { margin-top: var(--sp-4); border-top: 1px solid var(--cedar-line); }
+.faq-item { border-bottom: 1px solid var(--cedar-line); }
+.faq-item h3 { font-size: inherit; }
+.faq-item button { display: flex; align-items: center; justify-content: space-between; gap: var(--sp-3); width: 100%; min-height: 80px; padding: var(--sp-2) 0; border: 0; background: none; color: inherit; font: 500 var(--fs-s)/1.4 var(--font-heading); letter-spacing: .04em; text-align: left; cursor: pointer; }
+.faq-item .mark { position: relative; flex: none; width: 16px; height: 16px; }
+.faq-item .mark::before, .faq-item .mark::after { content: ""; position: absolute; top: 7px; left: 0; width: 16px; height: 1px; background: currentColor; transition: transform .3s ease; }
+.faq-item [aria-expanded="false"] .mark::after { transform: rotate(90deg); }
+.answer { display: grid; grid-template-rows: 1fr; transition: grid-template-rows .3s ease, visibility .3s; }
+.answer > div { overflow: hidden; }
+.answer p { padding: 0 40px var(--sp-3) 0; }
+.answer.closed { grid-template-rows: 0fr; visibility: hidden; }
+
+/* 最終案内 */
+.final { position: relative; isolation: isolate; overflow: hidden; text-align: center; }
+.final > img { position: absolute; inset: 0; z-index: -2; height: 100%; }
+.final::before { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(to bottom, rgba(32, 42, 34, .62), rgba(32, 42, 34, .74) 50%, var(--cedar)); }
+.final h2 { margin-top: var(--sp-2); }
+.final p.guide-text { margin-top: var(--sp-3); }
+.final .call-button { width: 100%; min-height: 80px; margin-top: var(--sp-4); font-size: 18px; }
+.final .number { display: block; margin-top: var(--sp-2); }
+
+/* フッター */
+.site-footer { padding-block: var(--sp-5) var(--sp-4); }
+.footer-name { font-family: var(--font-heading); font-size: var(--fs-s); letter-spacing: .12em; }
+.site-footer address { margin-top: var(--sp-2); font-style: normal; }
+.site-footer .about { margin-top: var(--sp-3); }
+.site-footer .small { margin-top: var(--sp-4); padding-top: var(--sp-2); border-top: 1px solid var(--flower-line); font-size: var(--fs-note); color: var(--flower-soft); }
+
+/* スマホの固定バー（ファーストビューを過ぎたら表示） */
+.call-bar { position: fixed; inset: auto 0 0; z-index: 10; display: flex; align-items: center; justify-content: center; gap: 12px; height: var(--bar); padding-bottom: env(safe-area-inset-bottom, 0px); background: var(--call); color: var(--cedar); font-weight: 500; letter-spacing: .08em; text-decoration: none; transform: translateY(100%); visibility: hidden; transition: transform .3s ease, visibility .3s; }
+.call-bar.is-visible { transform: none; visibility: visible; }
+.call-bar:focus-visible { outline-offset: -6px; }
+.call-bar svg { width: 20px; height: 20px; fill: currentColor; }
+
+/* フェードイン */
+.js .reveal { opacity: 0; transform: translateY(16px); transition: opacity .6s ease, transform .6s ease; transition-delay: var(--delay, 0s); }
+.js .reveal.is-shown { opacity: 1; transform: none; }
+
+@media (min-width: 768px) {
+  body { padding-bottom: 0; }
+  .call-bar { display: none; }
+  .site-header .inner { min-height: 80px; }
+  .site-name { font-size: 18px; }
+  .hero .inner { flex-direction: row-reverse; align-items: flex-end; padding-block: 96px var(--sp-5); max-width: 1440px; margin-inline: auto; }
+  .hero-name { align-self: center; gap: var(--sp-2); }
+  .hero-name .kind { font-size: 24px; }
+  .hero::after {
+    background:
+      linear-gradient(to bottom, rgba(20, 27, 21, .6), rgba(20, 27, 21, .06) 26%, rgba(20, 27, 21, .1) 40%, rgba(20, 27, 21, .62) 66%, rgba(20, 27, 21, .88)),
+      linear-gradient(to left, rgba(20, 27, 21, .72), rgba(20, 27, 21, .1) 42%);
+  }
+  .catch { font-size: var(--fs-l); }
+  .hero .lead { margin-top: var(--sp-3); }
+  .hero .call-button, .final .call-button { width: auto; }
+  .hero .call-button { margin-top: var(--sp-4); padding-inline: 32px; }
+  .final .call-button { padding-inline: 64px; }
+
+  .reason { display: grid; grid-template-columns: 3fr 2fr; gap: var(--sp-4); align-items: center; }
+  .reason + .reason { margin-top: 96px; }
+  .reason figure { margin-inline: 0; }
+  .reason:nth-child(even) { grid-template-columns: 2fr 3fr; }
+  .reason:nth-child(even) figure { order: 1; }
+  .reason .number { margin-top: 0; }
+
+  .stay { grid-template-columns: 1fr 1fr; align-items: center; }
+  .stay figure { position: relative; height: 100%; }
+  .stay figure img { height: 100%; min-height: 720px; aspect-ratio: auto; }
+  .stay figcaption { position: absolute; left: 0; bottom: 0; margin: 0; padding: 8px 16px; background: var(--cedar); }
+  .stay .text { max-width: 550px; padding: var(--sp-section) var(--gutter); }
+
+  .map iframe { height: 480px; }
+  .facts > div { grid-template-columns: 96px 1fr; }
+  .final { padding-block: 160px; }
+  .final h2 { font-size: var(--fs-xl); }
+}
+
+@media (min-width: 1024px) {
+  .hero .catch { font-size: var(--fs-xl); }
+  /* 理由の見出しは縦書きにして、3つの理由のあいだ画面に残す */
+  .reasons .layout { display: grid; grid-template-columns: 1fr 160px; gap: var(--sp-5); }
+  .reasons .heading { order: 1; position: sticky; top: 96px; align-self: start; display: flex; flex-direction: column; align-items: flex-end; gap: var(--sp-3); }
+  .reasons h2 { writing-mode: vertical-rl; margin: 0; }
+  .reason-list { margin-top: 0; }
+  .stay .text { padding-inline: 96px 40px; max-width: 640px; }
+  .guide .layout { display: grid; grid-template-columns: 6fr 5fr; gap: var(--sp-5); align-items: center; }
+  .guide figure { margin: 0 0 0 clamp(-240px, calc((100vw - var(--container)) / -2), -40px); }
+  .access .layout { display: grid; grid-template-columns: 6fr 5fr; gap: var(--sp-5); align-items: end; }
+  .access .facts { margin-top: 0; }
+  .faq .layout { display: grid; grid-template-columns: 1fr 1fr; gap: var(--sp-5); }
+  .faq-list { margin-top: 0; }
+  .site-footer .columns { display: grid; grid-template-columns: 1fr 1fr; gap: var(--sp-5); align-items: end; }
+  .site-footer .about { margin-top: 0; }
+}
+
+/* 背の低いスマホでも、電話ボタンを最初の画面に収める */
+@media (max-width: 767px) and (max-height: 640px) {
+  :root { --fs-logo: 44px; }
+  .hero .inner { gap: var(--sp-2); padding-top: 64px; padding-bottom: var(--sp-2); }
+  .hero .lead { margin-top: var(--sp-1); }
+  .hero .call-button { min-height: 56px; margin-top: var(--sp-2); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  .js .reveal { opacity: 1; transform: none; }
+}
+</style>
+</head>
+<body>
+
+<!-- 電話アイコン（共通部品） -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="icon-tel" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.2.4 2.4.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.3 0 .7-.3 1z"/></symbol></svg>
+
+<!-- ヘッダー -->
+<header class="site-header">
+  <div class="inner">
+    <span class="site-name">農家民宿祖谷八景</span>
+    <a class="header-call" href="tel:09047896259">電話する</a>
+  </div>
+</header>
+
+<main>
+
+  <!-- ファーストビュー -->
+  <section class="hero dark" id="top" aria-labelledby="hero-title">
+    <picture>
+      <source media="(min-width: 768px)" srcset="https://images.unsplash.com/photo-1614651857189-9e8cefefaf51?q=80&amp;w=1600&amp;h=1000&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.5&amp;fp-y=0.4&amp;fp-z=1 1600w, https://images.unsplash.com/photo-1614651857189-9e8cefefaf51?q=70&amp;w=2400&amp;h=1500&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.5&amp;fp-y=0.4&amp;fp-z=1 2400w" sizes="100vw" width="1600" height="1000">
+      <img src="https://images.unsplash.com/photo-1614651857189-9e8cefefaf51?q=70&amp;w=800&amp;h=1500&amp;auto=format&amp;fit=crop" srcset="https://images.unsplash.com/photo-1614651857189-9e8cefefaf51?q=70&amp;w=800&amp;h=1500&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1614651857189-9e8cefefaf51?q=60&amp;w=1200&amp;h=2250&amp;auto=format&amp;fit=crop 1200w" sizes="100vw" width="800" height="1500" alt="太いつるを編んだ祖谷のかずら橋が、秋の森の奥へまっすぐ伸びる" loading="eager" fetchpriority="high" onerror="swapPhoto(this,'https://images.unsplash.com/photo-1792019666706-f0e1c8e8cd5c?q=80&amp;w=1600&amp;h=1000&amp;auto=format&amp;fit=crop')">
+    </picture>
+    <div class="inner">
+      <h1 class="hero-name" id="hero-title"><span class="kind">農家民宿</span><span class="name">祖谷八景</span></h1>
+      <div>
+        <p class="catch"><span class="phrase">そばを打ち、</span><span class="phrase">祖谷の夜に泊まる。</span></p>
+        <p class="lead">徳島県三好市東祖谷、山あいの農家民宿です。<br>そば打ちと田舎料理を体験できます。</p>
+        <a class="call-button" href="tel:09047896259"><svg aria-hidden="true"><use href="#icon-tel"/></svg>電話で予約・問い合わせる</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 選ばれる理由 -->
+  <section class="section light reasons" aria-labelledby="reasons-title">
+    <div class="container layout">
+      <div class="heading">
+        <p class="sublabel" lang="en">REASON</p>
+        <h2 id="reasons-title"><span class="phrase">祖谷まで来る理由が、</span><span class="phrase">ここにある。</span></h2>
+      </div>
+      <div class="reason-list">
+        <article class="reason">
+          <figure class="reveal"><img src="https://images.unsplash.com/photo-1609053175487-f2bf03ba92b0?q=80&amp;w=1600&amp;h=1067&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.6&amp;fp-y=0.85&amp;fp-z=1.75" srcset="https://images.unsplash.com/photo-1609053175487-f2bf03ba92b0?q=80&amp;w=800&amp;h=533&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.6&amp;fp-y=0.85&amp;fp-z=1.75 800w, https://images.unsplash.com/photo-1609053175487-f2bf03ba92b0?q=80&amp;w=1600&amp;h=1067&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.6&amp;fp-y=0.85&amp;fp-z=1.75 1600w" sizes="(min-width:1024px) 560px, 100vw" width="1600" height="1067" alt="長い麺棒に生地を巻きつけ、薄くのばしていく手元" loading="lazy" decoding="async" onerror="swapPhoto(this,'https://images.unsplash.com/photo-1616898650098-0c9f737f8c04?q=80&amp;w=1600&amp;h=1067&amp;auto=format&amp;fit=crop')"></figure>
+          <div class="reveal" style="--delay:.1s">
+            <p class="number">01</p>
+            <h3>そばを、<span class="phrase">自分の手で打つ。</span></h3>
+            <div class="prose"><p>祖谷八景では、そば打ち体験ができます。食べるだけだったそばが、自分で打つものに変わります。</p></div>
+          </div>
+        </article>
+        <article class="reason">
+          <figure class="reveal"><img src="https://images.unsplash.com/photo-1793164449853-c011a75d3641?q=80&amp;w=1600&amp;h=1067&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.38&amp;fp-y=0.72&amp;fp-z=1.45" srcset="https://images.unsplash.com/photo-1793164449853-c011a75d3641?q=80&amp;w=800&amp;h=533&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.38&amp;fp-y=0.72&amp;fp-z=1.45 800w, https://images.unsplash.com/photo-1793164449853-c011a75d3641?q=80&amp;w=1600&amp;h=1067&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.38&amp;fp-y=0.72&amp;fp-z=1.45 1600w" sizes="(min-width:1024px) 560px, 100vw" width="1600" height="1067" alt="白菜やきのこ、にんじんが湯気を立てて煮える土鍋" loading="lazy" decoding="async" onerror="swapPhoto(this,'https://images.unsplash.com/photo-1793165136267-80f1ca26db42?q=80&amp;w=1600&amp;h=1067&amp;auto=format&amp;fit=crop')"></figure>
+          <div class="reveal" style="--delay:.1s">
+            <p class="number">02</p>
+            <h3>田舎料理は、<span class="phrase">作るところから。</span></h3>
+            <div class="prose"><p>田舎料理の体験もできます。旅先の味を、台所に立つ時間ごと持ち帰ってください。</p></div>
+          </div>
+        </article>
+        <article class="reason">
+          <figure class="reveal"><img src="https://images.unsplash.com/photo-1792019666706-f0e1c8e8cd5c?q=80&amp;w=1600&amp;h=1067&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.0&amp;fp-y=0.0&amp;fp-z=2" srcset="https://images.unsplash.com/photo-1792019666706-f0e1c8e8cd5c?q=80&amp;w=800&amp;h=533&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.0&amp;fp-y=0.0&amp;fp-z=2 800w, https://images.unsplash.com/photo-1792019666706-f0e1c8e8cd5c?q=80&amp;w=1600&amp;h=1067&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.0&amp;fp-y=0.0&amp;fp-z=2 1600w" sizes="(min-width:1024px) 560px, 100vw" width="1600" height="1067" alt="祖谷の深い森の中、太い丸太の柱から伸びるかずら橋のつる" loading="lazy" decoding="async" onerror="swapPhoto(this,'https://images.unsplash.com/photo-1614651857189-9e8cefefaf51?q=80&amp;w=1600&amp;h=1067&amp;auto=format&amp;fit=crop')"></figure>
+          <div class="reveal" style="--delay:.1s">
+            <p class="number">03</p>
+            <h3>秘境と呼ばれる<span class="phrase">山あいにある。</span></h3>
+            <div class="prose"><p>宿の場所は、三好市の東祖谷中上。大歩危駅からタクシーで約40分です。遠いからこそ、日常がきちんと遠くなります。</p></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 宿の紹介 -->
+  <section class="dark stay" aria-labelledby="stay-title">
+    <figure><img src="https://images.unsplash.com/photo-1709115422466-560e81523fe5?q=80&amp;w=1600&amp;h=2000&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.5&amp;fp-y=0.62&amp;fp-z=1&amp;sat=-22" srcset="https://images.unsplash.com/photo-1709115422466-560e81523fe5?q=80&amp;w=800&amp;h=1000&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.5&amp;fp-y=0.62&amp;fp-z=1&amp;sat=-22 800w, https://images.unsplash.com/photo-1709115422466-560e81523fe5?q=80&amp;w=1600&amp;h=2000&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.5&amp;fp-y=0.62&amp;fp-z=1&amp;sat=-22 1600w" sizes="(min-width:768px) 50vw, 100vw" width="1600" height="2000" alt="白いそばの花が咲く斜面から、深い谷と幾重にも重なる徳島の山を望む風景" loading="lazy" decoding="async" onerror="swapPhoto(this,'https://images.unsplash.com/photo-1795910312419-c7e7156fd326?q=80&amp;w=1600&amp;h=2000&amp;auto=format&amp;fit=crop')"><figcaption>そばの花が咲く、徳島の山あいの谷</figcaption></figure>
+    <div class="text reveal">
+      <p class="sublabel" lang="en">STAY</p>
+      <h2 id="stay-title"><span class="phrase">東祖谷中上で、</span><span class="phrase">山の時間に</span><span class="phrase">身をあずける。</span></h2>
+      <div class="prose">
+        <p>祖谷八景は、東祖谷中上の農家民宿です。</p>
+        <p>祖谷は、深い渓谷とかずら橋で知られる山里。昼はそばを打ち、日が暮れたら山の宿で休む。</p>
+        <p>予定を詰めこまない1日を、ここで過ごしてください。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 宿泊案内 -->
+  <section class="section light guide" aria-labelledby="guide-title">
+    <div class="container layout">
+      <figure class="reveal"><img src="https://images.unsplash.com/photo-1753071963638-7e83f348f19a?q=80&amp;w=1600&amp;h=1200&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.6&amp;fp-y=0.6&amp;fp-z=1" srcset="https://images.unsplash.com/photo-1753071963638-7e83f348f19a?q=80&amp;w=800&amp;h=600&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.6&amp;fp-y=0.6&amp;fp-z=1 800w, https://images.unsplash.com/photo-1753071963638-7e83f348f19a?q=80&amp;w=1600&amp;h=1200&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.6&amp;fp-y=0.6&amp;fp-z=1 1600w" sizes="(min-width:1024px) 620px, 100vw" width="1600" height="1200" alt="木の盆に置かれた、丸い器に盛られたざるそば" loading="lazy" decoding="async" onerror="swapPhoto(this,'https://images.unsplash.com/photo-1766634001888-5d632d62689a?q=80&amp;w=1600&amp;h=1200&amp;auto=format&amp;fit=crop')"></figure>
+      <div class="reveal" style="--delay:.1s">
+        <p class="sublabel" lang="en">EXPERIENCE</p>
+        <h2 id="guide-title"><span class="phrase">打って、作って、</span><span class="phrase">泊まる。</span></h2>
+        <p>ご希望の日と人数、体験したいことをお電話でお伝えください。</p>
+        <dl class="facts">
+          <div><dt>体験</dt><dd>そば打ち体験<br>田舎料理体験</dd></div>
+          <div><dt>料金</dt><dd>お問い合わせください</dd></div>
+          <div><dt>予約</dt><dd>お電話で直接承ります<br><a class="tel-link" href="tel:09047896259">090-4789-6259</a></dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <!-- アクセス -->
+  <section class="section dark access" aria-labelledby="access-title">
+    <div class="container">
+      <div class="layout">
+        <div class="reveal">
+          <p class="sublabel" lang="en">ACCESS</p>
+          <h2 id="access-title"><span class="phrase">大歩危駅から約40分、</span><span class="phrase">谷の奥へ。</span></h2>
+          <div class="prose"><p>大歩危駅からはタクシーをご利用ください。詳しい道順は、お電話でお尋ねください。</p></div>
+        </div>
+        <dl class="facts reveal" style="--delay:.1s">
+          <div><dt>所在地</dt><dd>徳島県三好市東祖谷中上66-2</dd></div>
+          <div><dt>電話番号</dt><dd><a class="tel-link" href="tel:09047896259">090-4789-6259</a></dd></div>
+          <div><dt>交通</dt><dd>大歩危駅からタクシーで約40分</dd></div>
+        </dl>
+      </div>
+      <div class="map reveal">
+        <iframe src="https://maps.google.com/maps?q=徳島県三好市東祖谷中上66-2&amp;output=embed" title="農家民宿祖谷八景（徳島県三好市東祖谷中上66-2）の地図" width="1100" height="480" loading="lazy"></iframe>
+        <a class="map-link" href="https://maps.google.com/maps?q=徳島県三好市東祖谷中上66-2" target="_blank" rel="noopener">Googleマップで場所を開く</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- よくある質問 -->
+  <section class="section light faq" aria-labelledby="faq-title">
+    <div class="container layout">
+      <div class="reveal">
+        <p class="sublabel" lang="en">FAQ</p>
+        <h2 id="faq-title"><span class="phrase">電話の前に、</span><span class="phrase">知っておきたいこと。</span></h2>
+      </div>
+      <div class="faq-list reveal" style="--delay:.1s">
+        <div class="faq-item">
+          <h3><button type="button" aria-expanded="true" aria-controls="answer-1" id="question-1">予約はどうすればいいですか？<span class="mark" aria-hidden="true"></span></button></h3>
+          <div class="answer" id="answer-1" role="region" aria-labelledby="question-1"><div><p>お電話で直接ご予約ください。ご希望の日や体験のこともご相談いただけます。<br><a class="tel-link" href="tel:09047896259">090-4789-6259</a></p></div></div>
+        </div>
+        <div class="faq-item">
+          <h3><button type="button" aria-expanded="true" aria-controls="answer-2" id="question-2">どんな体験ができますか？<span class="mark" aria-hidden="true"></span></button></h3>
+          <div class="answer" id="answer-2" role="region" aria-labelledby="question-2"><div><p>そば打ちと田舎料理の体験ができます。内容の詳細は、ご予約の際にお尋ねください。</p></div></div>
+        </div>
+        <div class="faq-item">
+          <h3><button type="button" aria-expanded="true" aria-controls="answer-3" id="question-3">料金はいくらですか？<span class="mark" aria-hidden="true"></span></button></h3>
+          <div class="answer" id="answer-3" role="region" aria-labelledby="question-3"><div><p>お電話でお問い合わせください。このページには料金を載せていないため、宿から直接ご案内します。</p></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 最終案内 -->
+  <section class="section dark final" aria-labelledby="final-title">
+    <img src="https://images.unsplash.com/photo-1795910312419-c7e7156fd326?q=80&amp;w=1600&amp;h=1000&amp;auto=format&amp;fit=crop" srcset="https://images.unsplash.com/photo-1795910312419-c7e7156fd326?q=80&amp;w=800&amp;h=500&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1795910312419-c7e7156fd326?q=80&amp;w=1600&amp;h=1000&amp;auto=format&amp;fit=crop 1600w" sizes="100vw" width="1600" height="1000" alt="曇り空の下、斜面を埋めつくす杉の森" loading="lazy" decoding="async" onerror="swapPhoto(this,'https://images.unsplash.com/photo-1709115422466-560e81523fe5?q=80&amp;w=1600&amp;h=1000&amp;auto=format&amp;fit=crop')">
+    <div class="container reveal">
+      <p class="sublabel" lang="en">RESERVE</p>
+      <h2 id="final-title"><span class="phrase">そばを打ち、</span><span class="phrase">祖谷の夜に泊まる。</span></h2>
+      <p class="guide-text"><span class="phrase">泊まりたい日が決まったら、</span><span class="phrase">お電話ください。</span></p>
+      <a class="call-button" href="tel:09047896259"><svg aria-hidden="true"><use href="#icon-tel"/></svg>電話で予約・問い合わせる</a>
+      <p class="number"><a class="tel-link" href="tel:09047896259">090-4789-6259</a></p>
+    </div>
+  </section>
+
+</main>
+
+<!-- フッター -->
+<footer class="dark site-footer">
+  <div class="container">
+    <div class="columns">
+      <div>
+        <p class="footer-name">農家民宿祖谷八景</p>
+        <address>徳島県三好市東祖谷中上66-2<br><a class="tel-link" href="tel:09047896259">090-4789-6259</a></address>
+      </div>
+      <p class="about">このサイトは農家民宿祖谷八景の紹介ページです。<br>風景と料理の写真はイメージです。</p>
+    </div>
+    <p class="small">このページは試作版です。制作：Web制作 沓抜勇斗／ご連絡は yutton421@gmail.com まで</p>
+  </div>
+</footer>
+
+<!-- スマホの固定バー -->
+<a class="call-bar" href="tel:09047896259"><svg aria-hidden="true"><use href="#icon-tel"/></svg>電話する</a>
+
+<script>
+(function () {
+  // よくある質問の開閉（JavaScriptが動かない環境では全て開いた状態）
+  document.querySelectorAll('.faq-item button').forEach(function (button) {
+    var answer = document.getElementById(button.getAttribute('aria-controls'));
+    function set(open) {
+      button.setAttribute('aria-expanded', String(open));
+      answer.classList.toggle('closed', !open);
+    }
+    set(false);
+    button.addEventListener('click', function () {
+      set(button.getAttribute('aria-expanded') !== 'true');
+    });
+  });
+
+  var bar = document.querySelector('.call-bar');
+  var reveals = document.querySelectorAll('.reveal');
+  if (!('IntersectionObserver' in window)) {
+    bar.classList.add('is-visible');
+    reveals.forEach(function (el) { el.classList.add('is-shown'); });
+    return;
+  }
+
+  // 固定バー: ファーストビューが画面から外れたら表示
+  new IntersectionObserver(function (entries) {
+    bar.classList.toggle('is-visible', !entries[entries.length - 1].isIntersecting);
+  }).observe(document.getElementById('top'));
+
+  // スクロールに合わせたフェードイン
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('is-shown');
+        io.unobserve(entry.target);
+      }
+    });
+  }, { rootMargin: '0px 0px -8% 0px' });
+  reveals.forEach(function (el) { io.observe(el); });
+})();
+</script>
+<script data-goatcounter="https://yutton421.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
